@@ -1,0 +1,26 @@
+
+    "layer": "top",
+    "position": "left",
+    "height": 700,
+    "width": 24,
+    "spacing": 6,
+
+    // Top
+    "modules-left": [
+        "clock"
+    ],
+    "modules-center":[
+        "hyprland/workspaces"
+    ],
+    "modules-right": [
+        "tray",
+        "wireplumber",
+        "bluetooth",
+        "network",
+        "battery"
+    ],
+    // Load module definitions
+    "include": [
+        "~/.config/waybar/modules.json"
+    ]
+}
